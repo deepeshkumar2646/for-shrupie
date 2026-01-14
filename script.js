@@ -209,6 +209,15 @@ function showFinalMessage() {
   setActions("");
 }
 
+function rand(min, max) {
+  return min + Math.random() * (max - min);
+}
+
+function clamp(n, a, b) {
+  return Math.max(a, Math.min(b, n));
+}
+
+
 /**********************
  Canvas Optimized ❤️ (Hearts + Flowers)
 **********************/
@@ -347,3 +356,4 @@ setInterval(() => {
 
   requestAnimationFrame(tick);
 })();
+
