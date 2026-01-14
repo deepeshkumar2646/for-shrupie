@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Love ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Canvas drawings (hearts on sides + floating flowers/hearts) -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <!-- Pink glow that follows cursor -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+ <main class="wrap">
+  <section class="card heart-outline" role="dialog" aria-live="polite">
+    <h1 id="title" class="type-caret gradient-text"></h1>
+    <p id="subtitle"></p>
+    <div class="actions" id="actions"></div>
+  </section>
+</main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
